@@ -1,0 +1,6 @@
+# meterId,unitName,previousReading,currentReading
+MTR001,Lab-1,1000,1080
+MTR002,Block-A,2000,2250
+MTR003,Hostel,5000,5420
+MTR004,Workshop,3000,3650
+MTR005,Library,800,950
