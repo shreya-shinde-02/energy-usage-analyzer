@@ -1,0 +1,11 @@
+# Build output (created by make, removed by make clean)
+build/
+*.o
+*.out
+*.exe
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
